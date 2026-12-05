@@ -1,7 +1,8 @@
 # Instagram
 
 A Claude plugin that helps you answer Instagram DMs and comments. Sign in
-with Instagram and Claude lists who is waiting for an answer, reads the
+with Instagram and Claude lists who is waiting for an answer, reads t
+
 conversation, drafts the reply in your voice and sends it once you approve.
 Without signing in, paste a conversation or a screenshot and Claude drafts
 the reply for you to send.
